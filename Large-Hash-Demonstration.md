@@ -8,7 +8,7 @@ took to perform each form. It then compares the generated hashes with known valu
 message is presented through the system console. If any tests fail a corresponding message is presented through the system
 console.
 
-#Building the Application
+# Building the Application
 To build this project, the project corresponding to the functionality desired must be opened in MPLAB X IDE or the IAR IDE. The following tables list and describe the project and supported configurations. The parent folder for these files is crypto/apps/large_hash/firmware.
 
 ## MPLAB X IDE Projects
@@ -31,13 +31,13 @@ The application is built by using the standard MPLAB X IDE buttons.
 1. Once the project is loaded, click on Project in the Main Toolbar.
 2. Click on Make under the Project menu to build the demo. 
 
-#Configuring the Hardware
+# Configuring the Hardware
 Refer to the following pages to configure the hardware:
 * [SAM E70 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E70-Xplained-Ultra-Board)
 * [SAM E54 Xplained Project](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E54-Xplained-Pro-Board)
 * [SAM A5D2 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-A5D2-Xplained-Ultra-Board)
 
-#Running the Demostration
+# Running the Demostration
 1. First connect the board to the PC as described in the 'Configuring the Hardware' section.
 2. Configure a terminal application (ex. Tera Term) to access the newly attached serial port. The parameters to use:
 	* 115,200 bps

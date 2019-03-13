@@ -1,4 +1,4 @@
-#Configuring the Hardware
+# Configuring the Hardware
 
 Refer to the following image for an illustration for where to connect the cables to.
 

@@ -1,10 +1,10 @@
-#Introduction
+# Introduction
 This application demonstrates a simple web client using wolfSSL as a TLS library.
 
-#Description
+# Description
 This configuration demonstrates creating an Internet client that uses the MPLAB Harmony TCP API to create a TCP/IP connection to a Web server. The connection can either be clear text, or it can use SSL to encrypt the connection with wolfSSL. 
 
-#Building the Application
+# Building the Application
 To build this project, the project corresponding to the functionality desired must be opened in MPLAB X IDE. The following table list and describes the project and supported configurations. The parent folder for these files is crypto/apps/wolfssl_tcp_client/firmware.
 
 ## MPLAB X IDE Projects
@@ -18,11 +18,11 @@ This table lists the name and location of the MPLAB X IDE project folder for the
 The application is built by using the standard MPLAB X IDE buttons.
 
 
-#Configuring the Hardware
+# Configuring the Hardware
 Refer to the following page to configure the hardware:
 * [SAM E70 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E70-Xplained-Ultra-Board)
 
-#Running the Demostration
+# Running the Demostration
 1. First connect the board to the PC as described in the 'Configuring the Hardware' section.
 2. Configure a terminal application (ex. Tera Term) to access the newly attached serial port. The parameters to use:
 	* 115,200 bps

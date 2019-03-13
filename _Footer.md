@@ -17,7 +17,7 @@ initialization vectors (IV).
 The library provides functions to generate either a single pseudo-random number, or a block of such numbers.
 
 MPLAB Harmony Crypto Demonstrations
-* Encrypt / Decrypt: Application that demonstrates the cryptographic algorithms available in the crypto library
+* [Encrypt / Decrypt](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Encrypt---Decrypt-Demonstration): Application that demonstrates the cryptographic algorithms available in the crypto library
 * Large Hash: Application that demonstrates how to hash very large areas.
 * wolfssl TCP Client: Application that demonstrates a simple web client using TLS
 * wolfssl TCP Server: Application that demonstrates a simple web server using TLS.

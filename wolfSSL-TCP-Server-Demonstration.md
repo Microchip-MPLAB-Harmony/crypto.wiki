@@ -20,7 +20,7 @@ The application is built by using the standard MPLAB X IDE buttons.
 
 #Configuring the Hardware
 Refer to the following page to configure the hardware:
-* [SAM E70 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E70-Xplained-Ultra-Board.md)
+* [SAM E70 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E70-Xplained-Ultra-Board)
 
 #Running the Demostration
 1. First connect the board to the PC as described in the 'Configuring the Hardware' section.

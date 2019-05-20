@@ -14,13 +14,31 @@ This table lists the name and location of the MPLAB X IDE project folder for the
 | --- | --- | ---|
 | sam_e70_xplained_ultra.X | sam_e70_xplained_ultra | wolfSSL TCP Server project using the SAME70 and hardware accelerated cryptography|
 | sam_e70_xplained_ultra_sw.X | sam_e70_xplained_ultra | wolfSSL TCP Server project using the SAME70 and software cryptography|
+| sam_e70_xplained_ultra_sw.X | sam_e70_xplained_ultra | wolfSSL TCP Server project using the SAME70 and software cryptography|
+| sam_e54_xpro_sw.X | sam_e54_xplained_pro | wolfSSL TCP Server project using the SAME54 and software cryptography||
+| pic32mz_ef_sk_sw.X | pic32mz_ef_sk | wolfSSL TCP Server project using the PIC32MZ-EF and software cryptography|
+| pic32mz_ef_sk.X | pic32mz_ef_sk | wolfSSL TCP Server project using the PIC32MZ-EF and hardware cryptography|
+| pic32mz_ef_sk_rtos.X | pic32mz_ef_sk | EwolfSSL TCP Server project using the PIC32MZ-EF and hardware cryptography. The software has been enabled to use freeRTOS.|
 
 The application is built by using the standard MPLAB X IDE buttons.
+
+## IAR IDE Projects
+| Project Name | BSP Used | Description |
+| --- | --- | ---|
+| sam_a5d2_xplained_ultra_sw.IAR | SAM A5D2 Xplained Ultra | wolfSSL TCP Server project using the SAMA5D2 and software cryptography |
+| sam_a5d2_xplained_ultra.IAR | SAM A5D2 Xplained Ultra | wolfSSL TCP Server project using the SAMA5D2 and hardware cryptography |
+| sam_a5d2_xplained_ultra_rtos.IAR | SAM A5D2 Xplained Ultra | wolfSSL TCP Server project using the SAMA5D2 and software cryptography. The software has been enabled to use freeRTOS. |
+
+1. Once the project is loaded, click on Project in the Main Toolbar.
+2. Click on Make under the Project menu to build the demo. 
 
 
 # Configuring the Hardware
 Refer to the following page to configure the hardware:
 * [SAM E70 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E70-Xplained-Ultra-Board)
+* [SAM E54 Xplained Project](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E54-Xplained-Pro-Board)
+* [SAM A5D2 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-A5D2-Xplained-Ultra-Board)
+* [PIC32MZ EF Starter Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-PIC32MZ-EF-Starter-Kit)
 
 # Running the Demostration
 1. First connect the board to the PC as described in the 'Configuring the Hardware' section.

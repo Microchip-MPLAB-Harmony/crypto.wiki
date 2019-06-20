@@ -2,7 +2,7 @@
 
 Refer to the following image for an illustration for where to connect the cables to.
 
-![SAM 9x60 EK](images/9x60edit.png)
+![SAM 9x60 EK](images/9x60edit.jpg)
 
 1. Connect the 10 pin debugger cable to the DEBUG SWD port.  Note that Pin 1 (red) is closest the USB power port
 2. (For the wolfSSL demonstrations) connect an Ethernet cable to the Ethernet Port

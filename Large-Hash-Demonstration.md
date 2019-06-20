@@ -34,6 +34,9 @@ The application is built by using the standard MPLAB X IDE buttons.
 | sam_a5d2_xplained_ultra_sw.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and software cryptography |
 | sam_a5d2_xplained_ultra.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and hardware cryptography |
 | sam_a5d2_xplained_ultra_rtos.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and hardware cryptography. The software has been enabled to use freeRTOS. |
+| sam_9x50_ek_sw.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and software cryptography |
+| sam_9x50_ek.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography |
+| sam_9x50_ek_rtos.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography. The software has been enabled to use freeRTOS. |
 
 1. Once the project is loaded, click on Project in the Main Toolbar.
 2. Click on Make under the Project menu to build the demo. 
@@ -44,6 +47,7 @@ Refer to the following pages to configure the hardware:
 * [SAM E54 Xplained Project](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E54-Xplained-Pro-Board)
 * [SAM A5D2 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-A5D2-Xplained-Ultra-Board)
 * [PIC32MZ EF Starter Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-PIC32MZ-EF-Starter-Kit)
+* [SAM 9x60 EK](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-9X60-EK-Board)
 
 
 # Running the Demostration

@@ -17,5 +17,3 @@ The library provides functions to generate either a single pseudo-random number,
 ## MPLAB Harmony Crypto Demonstrations
 * [Encrypt / Decrypt](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Encrypt---Decrypt-Demonstration): Application that demonstrates the cryptographic algorithms available in the crypto library
 * [Large Hash](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Large-Hash-Demonstration): Application that demonstrates how to hash very large areas.
-* [wolfSSL TCP Client](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/wolfSSL-TCP-Client-Demonstration): Application that demonstrates a simple web client using TLS
-* [wolfSSL TCP Server](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/wolfSSL-TCP-Server-Demonstration): Application that demonstrates a simple web server using TLS.

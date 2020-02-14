@@ -24,6 +24,14 @@ This table lists the name and location of the MPLAB X IDE project folder for the
 | sam_l21_xpro_sw.X | sam_l21_xpro | Encrypt/Decrypt project using the SAML21 and software cryptography|
 | sam_l21_xpro.X | sam_l21_xpro | Encrypt/Decrypt project using the SAML21 and hardware cryptography|
 | sam_l21_xpro_rtos.X | sam_l21_xpro | Encrypt/Decrypt project using the SAML21 and software cryptography.  The software has been enabled to use freeRTOS.|
+| sam_rh71_ek_sw.X | sam_rh71_ek | Encrypt/Decrypt project using the SAMRH71 and software cryptography|
+| sam_rh71_ek.X | sam_rh71_ek | Encrypt/Decrypt project using the SAMRH71 and hardware cryptography|
+| sam_rh71_ek_rtos.X | sam_rh71_ek | Encrypt/Decrypt project using the SAMRH71 and hardware cryptography. The software has been enabled to use freeRTOS.|
+| pic32mz_w1_curiosity_sw.X | sam_l21_xpro | Encrypt/Decrypt project using the PIC32MZ-W1 and software cryptography|
+| pic32mz_w1_curiosity.X | sam_l21_xpro | Encrypt/Decrypt project using the PIC32MZ-W1 and hardware cryptography|
+| pic32mz_w1_curiosity_rtos.X | sam_l21_xpro | Encrypt/Decrypt project using the PIC32MZ-W1 and software cryptography.  The software has been enabled to use freeRTOS and the public key engine in the PIC32MZ-W1.|
+| sam_l11_xplained_pro_sw.X | sam_l11_xplained_pro | Encrypt/Decrypt project using the SAML11 and software cryptography|
+| sam_l11_xplained_pro_hw.X | sam_l11_xplained_pro | Encrypt/Decrypt project using the SAML11 and hardware cryptography|
 
 
 The application is built by using the standard MPLAB X IDE buttons.
@@ -37,6 +45,8 @@ The application is built by using the standard MPLAB X IDE buttons.
 | sam_9x60_ek_sw.IAR | SAM 9x60 EK | Encrypt/Decrypt project using the SAM9X60 and software cryptography |
 | sam_9x60_ek.IAR | SAM 9x60 EK | Encrypt/Decrypt project using the SAM9X60 and hardware cryptography |
 | sam_9x6_ek_rtos.IAR | SAM 9x60 EK | Encrypt/Decrypt project using the SAM9X60 and software cryptography. The software has been enabled to use freeRTOS. |
+| sam_e70_xplained_ultra.IAR | sam_e70_xplained_ultra | Encrypt/Decrypt project using the SAME70 and hardware accelerated cryptography|
+| sam_e70_xplained_ultra_sw.IAR | sam_e70_xplained_ultra | Encrypt/Decrypt project using the SAME70 and software cryptography|
 
 1. Once the project is loaded, click on Project in the Main Toolbar.
 2. Click on Make under the Project menu to build the demo. 
@@ -48,7 +58,10 @@ Refer to the following pages to configure the hardware:
 * [SAM A5D2 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-A5D2-Xplained-Ultra-Board)
 * [PIC32MZ EF Starter Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-PIC32MZ-EF-Starter-Kit)
 * [SAM L21 Xplained Pro](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-L21-Xplained-Pro-Board)
-* [SAM 9x60 EK](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-9X60-EK-Board)
+* [SAM9X60-EK Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-9X60-EK-Board)
+* [SAMRH71F20-EK Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-RH71-EK-Board)
+* [SAML11 Xplained Pro Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-L11-Xplained-Pro-Board)
+
 
 
 

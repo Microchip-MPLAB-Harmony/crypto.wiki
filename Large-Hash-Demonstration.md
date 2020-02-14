@@ -25,6 +25,12 @@ This table lists the name and location of the MPLAB X IDE project folder for the
 | pic32mz_ef_sk_sw.X | pic32mz_ef_sk | Large Hash project using the PIC32MZ-EF and software cryptography|
 | pic32mz_ef_sk.X | pic32mz_ef_sk | Large Hash project using the PIC32MZ-EF and hardware cryptography|
 | pic32mz_ef_sk_rtos.X | pic32mz_ef_sk | Large Hash project using the PIC32MZ-EF and hardware cryptography. The software has been enabled to use freeRTOS.|
+| sam_rh71_ek_sw.X | sam_rh71_ek | Large Hash project using the SAMRH71 and software cryptography|
+| sam_rh71_ek.X | sam_rh71_ek | Large Hash project using the SAMRH71 and hardware cryptography|
+| sam_rh71_ek_rtos.X | sam_rh71_ek | Large Hash project using the SAMRH71 and hardware cryptography. The software has been enabled to use freeRTOS.|
+| pic32mz_w1_curiosity_sw.X | sam_l21_xpro | Large Hash project using the PIC32MZ-W1 and software cryptography|
+| pic32mz_w1_curiosity.X | sam_l21_xpro | Large Hash project using the PIC32MZ-W1 and hardware cryptography|
+| pic32mz_w1_curiosity_rtos.X | sam_l21_xpro | Large Hash project using the PIC32MZ-W1 and software cryptography.  The software has been enabled to use freeRTOS.|
 
 The application is built by using the standard MPLAB X IDE buttons.
 
@@ -34,9 +40,9 @@ The application is built by using the standard MPLAB X IDE buttons.
 | sam_a5d2_xplained_ultra_sw.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and software cryptography |
 | sam_a5d2_xplained_ultra.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and hardware cryptography |
 | sam_a5d2_xplained_ultra_rtos.IAR | SAM A5D2 Xplained Ultra | Large Hash project using the SAMA5D2 and hardware cryptography. The software has been enabled to use freeRTOS. |
-| sam_9x50_ek_sw.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and software cryptography |
-| sam_9x50_ek.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography |
-| sam_9x50_ek_rtos.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography. The software has been enabled to use freeRTOS. |
+| sam_9x60_ek_sw.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and software cryptography |
+| sam_9x60_ek.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography |
+| sam_9x60_ek_rtos.IAR | SAM 9x60 EK | Large Hash project using the SAM9X60 and hardware cryptography. The software has been enabled to use freeRTOS. |
 
 1. Once the project is loaded, click on Project in the Main Toolbar.
 2. Click on Make under the Project menu to build the demo. 
@@ -47,7 +53,9 @@ Refer to the following pages to configure the hardware:
 * [SAM E54 Xplained Project](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-E54-Xplained-Pro-Board)
 * [SAM A5D2 Xplained Ultra](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-A5D2-Xplained-Ultra-Board)
 * [PIC32MZ EF Starter Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-PIC32MZ-EF-Starter-Kit)
-* [SAM 9x60 EK](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-9X60-EK-Board)
+* [SAM9X60-EK Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-9X60-EK-Board)
+* [SAMRH71F20-EK Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-RH71-EK-Board)
+* [SAML11 Xplained Pro Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/crypto/wiki/Configuring-the-SAM-L11-Xplained-Pro-Board)
 
 
 # Running the Demostration
